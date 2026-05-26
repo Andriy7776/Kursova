@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Вхід</title>
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:Segoe UI,sans-serif;
+background:linear-gradient(135deg,#6366f1,#8b5cf6,#ec4899);
+}
+.form-box{
+width:360px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:28px;
+color:white;
+box-shadow:0 10px 40px rgba(0,0,0,.2);
+}
+input{
+width:100%;
+padding:14px;
+margin-top:14px;
+border:none;
+border-radius:14px;
+background:rgba(255,255,255,.2);
+color:white;
+}
+input::placeholder{color:#eee}
+button{
+width:100%;
+padding:14px;
+margin-top:20px;
+border:none;
+border-radius:14px;
+font-size:16px;
+font-weight:700;
+background:white;
+color:#6d28d9;
+cursor:pointer;
+}
+a{color:white;display:block;text-align:center;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="form-box">
+<h1>👋 Вхід</h1>
+<p>Увійдіть у свій акаунт</p>
+<form method="POST">
+<input name="username" placeholder="Логін" required>
+<input name="password" type="password" placeholder="Пароль" required>
+<button>Увійти</button>
+<a href="/register">Створити акаунт</a>
+</form>
+</div>
+</body>
+</html>
